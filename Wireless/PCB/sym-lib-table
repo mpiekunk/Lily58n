@@ -1,0 +1,4 @@
+(sym_lib_table
+  (lib (name "Lily58_Wireless-rescue")(type "Legacy")(uri "${KIPRJMOD}/Lily58_Wireless-rescue.lib")(options "")(descr ""))
+  (lib (name "Keebrary")(type "KiCad")(uri "${KICAD_USER_KEEBRARY_DIR}/symbols/Keebrary.kicad_sym")(options "")(descr ""))
+)

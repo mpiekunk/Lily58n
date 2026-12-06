@@ -1,0 +1,8 @@
+(fp_lib_table
+  (lib (name "Keebrary")(type "KiCad")(uri "${KICAD_USER_KEEBRARY_DIR}/footprints/Keebrary.pretty")(options "")(descr ""))
+  (lib (name "Keyboard_Parts")(type "KiCad")(uri "${KICAD_USER_GITHUB_DIR}/keyboard_parts.pretty")(options "")(descr ""))
+  (lib (name "Digikey")(type "KiCad")(uri "${KICAD_USER_GITHUB_DIR}/digikey-kicad-library/digikey-footprints.pretty")(options "")(descr ""))
+  (lib (name "Keebio")(type "KiCad")(uri "${KICAD_USER_GITHUB_DIR}/Keebio-Parts.pretty")(options "")(descr ""))
+  (lib (name "Keyswitches")(type "KiCad")(uri "${KICAD_USER_GITHUB_DIR}/keyswitches.pretty")(options "")(descr ""))
+  (lib (name "Lilly58")(type "KiCad")(uri "${KICAD_USER_GITHUB_DIR}/Lily58/Wireless/PCB/Lily58_Wireless-footprint.pretty")(options "")(descr ""))
+)

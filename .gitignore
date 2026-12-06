@@ -1,0 +1,9 @@
+.DS_Store
+
+# KiCad: autosave backups, caches and per-user local settings
+*-backups/
+fp-info-cache
+*.kicad_prl
+*-bak
+_autosave-*
+~*.lck

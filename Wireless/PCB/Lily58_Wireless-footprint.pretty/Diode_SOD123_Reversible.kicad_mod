@@ -1,0 +1,89 @@
+(footprint "Diode_SOD123_Reversible" (version 20211014) (generator pcbnew)
+  placed (layer "F.Cu")
+  (tedit 5B8F6759)
+  (descr "SOD123, Diode, Horizontal")
+  (tags "SOD123, Diode, Horizontal")
+  (attr smd)
+  (fp_text reference "REF**" (at 0 -1.85) (layer "F.SilkS") hide
+    (effects (font (size 1 1) (thickness 0.15)))
+    (tstamp 26e31507-19e4-436a-a092-427350c867fa)
+  )
+  (fp_text value "Diode_SOD123_Reversible" (at 0 2) (layer "F.Fab") hide
+    (effects (font (size 1 1) (thickness 0.15)))
+    (tstamp b52d351a-0c1a-49d7-8494-c8869c031e7f)
+  )
+  (fp_text user "${REFERENCE}" (at 0 -1.45) (layer "B.SilkS") hide
+    (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    (tstamp 34bff021-5955-404d-8426-b30746a1338e)
+  )
+  (fp_text user "${REFERENCE}" (at 0 -1.75) (layer "B.Fab") hide
+    (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    (tstamp 2eb48d5d-eff3-4754-aaeb-d85a4344f081)
+  )
+  (fp_text user "${REFERENCE}" (at 0 -1.75) (layer "F.Fab") hide
+    (effects (font (size 1 1) (thickness 0.15)))
+    (tstamp 08075286-71b7-4a24-9f79-7ef4122b3ef2)
+  )
+  (fp_line (start 0.298274 0.379964) (end -0.336726 -0.001036) (layer "B.SilkS") (width 0.16) (tstamp 4de6bf3b-73d7-49e0-8441-22a2faa8d423))
+  (fp_line (start -0.336726 -0.001036) (end 0.298274 -0.382036) (layer "B.SilkS") (width 0.16) (tstamp 7892f670-0f62-41b6-8262-f6175de1b5ce))
+  (fp_line (start 0.3 -0.381) (end 0.3 0.381) (layer "B.SilkS") (width 0.16) (tstamp c485caaa-5da3-4082-8550-e749d0ee0e20))
+  (fp_poly (pts
+      (xy 0.298274 0.379964)
+      (xy -0.336726 -0.001036)
+      (xy 0.298274 -0.382036)
+    ) (layer "B.SilkS") (width 0.16) (fill solid) (tstamp 723def51-a2fd-4cdb-96f4-a17f8cb72326))
+  (fp_line (start -0.35 -0.001554) (end 0.285 -0.382554) (layer "F.SilkS") (width 0.16) (tstamp 424d000d-9edd-40a9-8cce-c070698ecc4b))
+  (fp_line (start 0.286726 -0.381518) (end 0.286726 0.380482) (layer "F.SilkS") (width 0.16) (tstamp 506c3676-9c68-41c5-98fc-3fa5ddbde1be))
+  (fp_line (start 0.285 0.379446) (end -0.35 -0.001554) (layer "F.SilkS") (width 0.16) (tstamp cb5b8bf9-7bf6-473e-bd6b-87e1702a70b9))
+  (fp_poly (pts
+      (xy 0.285 0.379446)
+      (xy -0.35 -0.001554)
+      (xy 0.285 -0.382554)
+    ) (layer "F.SilkS") (width 0.16) (fill solid) (tstamp 3080dd28-bf02-464d-b421-cd6537cd89a9))
+  (fp_line (start -2.8 -1.15) (end 2.8 -1.15) (layer "F.CrtYd") (width 0.05) (tstamp 113d1220-2f5a-47cb-b4fb-b317f5ff7d2d))
+  (fp_line (start 2.8 1.15) (end -2.8 1.15) (layer "F.CrtYd") (width 0.05) (tstamp 6042c352-c76c-49db-b195-b556247e149f))
+  (fp_line (start -2.8 -1.15) (end -2.8 1.15) (layer "F.CrtYd") (width 0.05) (tstamp 608c05ab-e2f8-4fce-b607-785154a7ef4e))
+  (fp_line (start 2.8 -1.15) (end 2.8 1.15) (layer "F.CrtYd") (width 0.05) (tstamp efec9449-490b-482d-b9c7-e20e5880985f))
+  (fp_poly (pts
+      (xy -0.675 0)
+      (xy 0.625 -0.7)
+      (xy 0.625 0.7)
+    ) (layer "B.Fab") (width 0.1) (fill solid) (tstamp 5c865e42-fd7e-4738-9e67-6a23506e29d7))
+  (fp_line (start 1.95 1) (end 1.95 -1) (layer "F.Fab") (width 0.1) (tstamp 10872449-853d-498e-8784-3fbf4292f2d3))
+  (fp_line (start -2.8 -0.635) (end -2.8 0.635) (layer "F.Fab") (width 0.127) (tstamp 128dc7ec-e345-411b-9619-96a490a5bc83))
+  (fp_line (start -1.55 -1) (end -1.55 1) (layer "F.Fab") (width 0.1) (tstamp 26059f4e-fb01-4bea-b843-383e73bf9fbf))
+  (fp_line (start -2.05 1) (end 1.95 1) (layer "F.Fab") (width 0.1) (tstamp 2dc37efb-b755-4c39-824b-9e31a135e7b8))
+  (fp_line (start -1.45 -1) (end -1.45 1) (layer "F.Fab") (width 0.1) (tstamp 38521d48-d31d-410a-8436-4e506891c56a))
+  (fp_line (start 1.95 -1) (end -2.05 -1) (layer "F.Fab") (width 0.1) (tstamp 50936f01-a990-4709-95d4-da39dd9c5f86))
+  (fp_line (start -1.4 -1) (end -1.4 1) (layer "F.Fab") (width 0.1) (tstamp a599655f-34d2-4e4d-8c7a-1d977a230357))
+  (fp_line (start -2.8 0) (end -2.05 0) (layer "F.Fab") (width 0.1) (tstamp c301f86a-e13c-48d8-84f4-47baf7158af6))
+  (fp_line (start -2.05 -1) (end -2.05 1) (layer "F.Fab") (width 0.1) (tstamp f666c020-ad38-4766-a090-d4baa0766748))
+  (fp_poly (pts
+      (xy -0.688274 0)
+      (xy 0.611726 -0.7)
+      (xy 0.611726 0.7)
+    ) (layer "F.Fab") (width 0.1) (fill solid) (tstamp 0fdf4029-e77e-44c6-bc7b-6ed323fe001e))
+  (pad "1" thru_hole rect (at -1.7 0) (size 1.8 1.6) (drill 0.5) (layers *.Cu *.Paste *.Mask) (tstamp 8d26909b-6f46-4c62-b0e3-ba554f48b0e7))
+  (pad "2" thru_hole rect (at 1.7 0) (size 1.8 1.6) (drill 0.5) (layers *.Cu *.Paste *.Mask) (tstamp cb9536e6-9c1b-43a3-9768-3ade04ca776e))
+  (group "" (id 35d0a5bf-e171-4d65-b14a-1b7a2df6e642)
+    (members
+      4de6bf3b-73d7-49e0-8441-22a2faa8d423
+      723def51-a2fd-4cdb-96f4-a17f8cb72326
+      7892f670-0f62-41b6-8262-f6175de1b5ce
+      c485caaa-5da3-4082-8550-e749d0ee0e20
+    )
+  )
+  (group "" (id 8ee9521a-0d82-4a53-9948-9027830cdceb)
+    (members
+      3080dd28-bf02-464d-b421-cd6537cd89a9
+      424d000d-9edd-40a9-8cce-c070698ecc4b
+      506c3676-9c68-41c5-98fc-3fa5ddbde1be
+      cb5b8bf9-7bf6-473e-bd6b-87e1702a70b9
+    )
+  )
+  (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.wrl"
+    (offset (xyz 0 0 -1.7))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 -180 0))
+  )
+)
